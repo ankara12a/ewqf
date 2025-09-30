@@ -1,4 +1,4 @@
-#include "data.h"
+ucut#cinclude "data.h"
 
 data::data()
 {}
