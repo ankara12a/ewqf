@@ -1,4 +1,4 @@
-#include "data.h"
+ctyctiyc#include "data.h"
 
 data::data()
 {}
