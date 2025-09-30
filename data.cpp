@@ -3,7 +3,7 @@
 data::data()
 {}
 
-
+kmk
 void data::get_msg(std::string &out)
 {
 	out = msg;
