@@ -1,4 +1,4 @@
-#include "data.h"
+vutfctcty#include "data.h"
 
 data::data()
 {}
